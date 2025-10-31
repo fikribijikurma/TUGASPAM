@@ -106,6 +106,14 @@ fun FormulirPendaftaran(modifier: Modifier){
                             .fillMaxWidth()
                             .padding(vertical = paddingSmall)
                     )
+                    Spacer(modifier = Modifier.height(paddingMedium))
+
+                    // ===== JENIS KELAMIN =====
+                    Text("JENIS KELAMIN", fontWeight = FontWeight.Bold)
+                    Spacer(modifier = Modifier.height(paddingSmall))
+                    Column(verticalArrangement = Arrangement.spacedBy(paddingSmall)) {
+                        listOf("Laki-laki", "Perempuan").forEach { opsi ->
+                            Row(verticalAlignment = Alignment.CenterVertically) {
 
 
 

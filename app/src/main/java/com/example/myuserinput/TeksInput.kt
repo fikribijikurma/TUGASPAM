@@ -114,6 +114,15 @@ fun FormulirPendaftaran(modifier: Modifier){
                     Column(verticalArrangement = Arrangement.spacedBy(paddingSmall)) {
                         listOf("Laki-laki", "Perempuan").forEach { opsi ->
                             Row(verticalAlignment = Alignment.CenterVertically) {
+                                RadioButton(
+                                    selected = jenisKelamin == opsi,
+                                    onClick = { jenisKelamin = opsi }
+                                )
+                                Text(opsi)
+                            }
+                        }
+                    }
+
 
 
 

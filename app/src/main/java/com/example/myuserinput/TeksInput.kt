@@ -98,6 +98,14 @@ fun FormulirPendaftaran(modifier: Modifier){
                 ) {
                     // ===== NAMA LENGKAP =====
                     Text("NAMA LENGKAP", fontWeight = FontWeight.Bold)
+                    OutlinedTextField(
+                        value = nama,
+                        onValueChange = { nama = it },
+                        placeholder = { Text("Isian nama lengkap") },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = paddingSmall)
+                    )
 
 
 

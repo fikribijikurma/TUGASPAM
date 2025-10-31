@@ -50,3 +50,14 @@ fun FormulirPendaftaran(modifier: Modifier){
     val paddingLarge = dimensionResource(id = R.dimen.padding_large)
     val buttonHeight = dimensionResource(id = R.dimen.button_height)
 
+    // === Background utama ===
+    Surface(
+        color = Color(0xFFF6ECFF),
+        modifier = Modifier.fillMaxSize()
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(top = 53.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {

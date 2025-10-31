@@ -96,6 +96,9 @@ fun FormulirPendaftaran(modifier: Modifier){
                         .padding(paddingMedium)
                         .fillMaxWidth()
                 ) {
+                    // ===== NAMA LENGKAP =====
+                    Text("NAMA LENGKAP", fontWeight = FontWeight.Bold)
+
 
 
 
